@@ -1,0 +1,70 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Environment and secrets (never commit these)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Build output
+dist/
+build/
+out/
+.next/
+.vite/
+*.tsbuildinfo
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Test and coverage output
+coverage/
+.nyc_output/
+
+# Caches
+.cache/
+.eslintcache
+.parcel-cache/
+.npm/
+.temp/
+.tmp/
+
+# Local database files and data volumes
+data/
+*.sqlite
+*.sqlite3
+.docker-data/
+mongo-data/
+pg-data/
+
+# Editor and IDE files
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Package manager artifacts you don't want mixed
+# (keep ONE lockfile committed: package-lock.json, yarn.lock or pnpm-lock.yaml)
+.yarn/*
+!.yarn/releases
+!.yarn/plugins
+
+# Ai Assist
+assist/
